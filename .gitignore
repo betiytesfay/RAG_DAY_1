@@ -1,0 +1,8 @@
+
+include
+Scripts
+Lib
+share
+
+.env
+pyvenv.cfg
